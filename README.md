@@ -1,4 +1,4 @@
-# Vuslup
+# Vuslup V1
 
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
